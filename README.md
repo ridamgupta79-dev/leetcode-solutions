@@ -355,6 +355,7 @@ My Leetcode Solutions
 | [0682-baseball-game](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -365,6 +366,7 @@ My Leetcode Solutions
 | [0496-next-greater-element-i](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -405,6 +407,7 @@ My Leetcode Solutions
 | ------- |
 | [0155-min-stack](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0155-min-stack) |
 | [0707-design-linked-list](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0707-design-linked-list) |
+| [0901-online-stock-span](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -455,4 +458,8 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0051-n-queens) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
