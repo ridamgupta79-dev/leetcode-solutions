@@ -84,6 +84,7 @@ My Leetcode Solutions
 | [0735-asteroid-collision](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0845-longest-mountain-in-array](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
+| [0860-lemonade-change](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -277,6 +278,7 @@ My Leetcode Solutions
 | [0455-assign-cookies](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0611-valid-triangle-number](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0611-valid-triangle-number) |
 | [0680-valid-palindrome-ii](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [0860-lemonade-change](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
