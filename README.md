@@ -46,6 +46,7 @@ My Leetcode Solutions
 | [0039-combination-sum](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0053-maximum-subarray) |
@@ -140,6 +141,7 @@ My Leetcode Solutions
 | ------- |
 | [0022-generate-parentheses](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -276,6 +278,7 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0055-jump-game) |
 | [0334-increasing-triplet-subsequence](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/ridamgupta79-dev/leetcode-solutions/tree/master/0455-assign-cookies) |
